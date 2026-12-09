@@ -1,5 +1,6 @@
 # DGMaNi
-Suivi (un peu plus;) sérieux des rencontres hebdo de D et G
+Suivi (un peu plus;) sérieux des rencontres hebdo de D et G  
+**Merci à G pour la gestion des archives et autres aspect de ce repo!**  
 ## Nomenclature des fichiers :
 DGMaNinnn_AAmm_20AAMMJJ-xx.ext où
 - **DGMaNi** est du texte,
